@@ -1,0 +1,11 @@
+{
+  "name": "YSQ-R-RU Тест схем",
+  "short_name": "YSQ-R",
+  "description": "Опросник ранних дезадаптивных схем",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0284c7",
+  "orientation": "portrait",
+  "icons": []
+}
